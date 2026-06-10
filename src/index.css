@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  /* Cream palette */
+  --color-cream-50: #FEFCF8;
+  --color-cream-100: #FAF7F2;
+  --color-cream-200: #F5EFE6;
+  --color-cream-300: #EDE0D0;
+
+  /* Gold palette */
+  --color-gold-300: #E8C97A;
+  --color-gold-400: #D4A843;
+  --color-gold-500: #B8860B;
+  --color-gold-600: #9A6F0A;
+
+  /* Typography */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: Poppins, Inter, sans-serif;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--color-cream-100);
+  color: #1f2937;
+  font-family: var(--font-sans);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
